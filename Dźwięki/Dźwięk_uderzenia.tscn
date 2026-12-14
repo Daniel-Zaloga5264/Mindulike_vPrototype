@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://be6wn0dvmr2sh"]
+
+[ext_resource type="PackedScene" uid="uid://deiw6qt7fdy0d" path="res://Dźwięki/Dźwięk_wzór.tscn" id="1_cw3h1"]
+[ext_resource type="AudioStream" uid="uid://b6kiui6e5gvl8" path="res://Dźwięki/uderzenie.wav" id="1_rvco1"]
+
+[node name="Dźwięk_uderzenia" unique_id=1729360248 instance=ExtResource("1_cw3h1")]
+stream = ExtResource("1_rvco1")
+max_distance = 600.0

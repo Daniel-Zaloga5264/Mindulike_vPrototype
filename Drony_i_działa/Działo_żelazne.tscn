@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://rtvdqwlp4srn"]
+
+[ext_resource type="PackedScene" uid="uid://tmctwouyd3i4" path="res://Drony_i_działa/Działo_Wzór.tscn" id="1_pxrbm"]
+[ext_resource type="Texture2D" uid="uid://brrd5cj6qnxhr" path="res://Drony_i_działa/podstawa_duża.png" id="2_g62kc"]
+[ext_resource type="Texture2D" uid="uid://blc1aeequbs48" path="res://Drony_i_działa/działo_żelazne_głowa.png" id="3_4ywrx"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_apv54"]
+atlas = ExtResource("2_g62kc")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1s41q"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_apv54")
+}],
+"loop": false,
+"name": &"default",
+"speed": 0.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1ps2h"]
+radius = 12.727922
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5tc3o"]
+radius = 11.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_fncl8"]
+radius = 12.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_aw5qi"]
+radius = 176.0
+
+[node name="Działo_żelazne" unique_id=1127783481 instance=ExtResource("1_pxrbm")]
+"przepływ_energii" = 150
+identyfikator = 32
+"maksymalna_ilość_wytrzymałości" = 225
+
+[node name="Obudowa" parent="." index="0" unique_id=1732178398]
+sprite_frames = SubResource("SpriteFrames_1s41q")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1458337755]
+shape = SubResource("CircleShape2D_1ps2h")
+
+[node name="CollisionShape2D" parent="Blokada_surowców" parent_id_path=PackedInt32Array(1046570904) index="0" unique_id=1717329143]
+shape = SubResource("CircleShape2D_5tc3o")
+
+[node name="Wejście_surowców" parent="." index="3" unique_id=1575467885]
+collision_mask = 16384
+
+[node name="CollisionShape2D" parent="Wejście_surowców" index="0" unique_id=1764392989]
+shape = SubResource("CircleShape2D_fncl8")
+
+[node name="Głowa" parent="." index="4" unique_id=277323823]
+rotation = -1.5707964
+texture = ExtResource("3_4ywrx")
+"maksymalna_ilość_amunicji" = 15
+"potrzebna_ilość_amunicji_do_wystrzału" = 3
+
+[node name="Strzelający_wykrywacz_celów" parent="Głowa" index="0" unique_id=1931155072]
+"siła_ataku" = 20
+"czas_ładowania_ataku" = 45
+"współrzędne_wyjścia_pocisków" = Array[Vector2]([Vector2(11, -7), Vector2(11, 0), Vector2(11, 7)])
+
+[node name="Zasięg_wykrywania" parent="Głowa/Strzelający_wykrywacz_celów" index="0" unique_id=1749506203]
+shape = SubResource("CircleShape2D_aw5qi")
+
+[node name="Celownik1" parent="Głowa/Strzelający_wykrywacz_celów" index="1" unique_id=298397309]
+target_position = Vector2(176.4, 0)
+
+[node name="Celownik2" parent="Głowa/Strzelający_wykrywacz_celów" index="2" unique_id=952514857]
+target_position = Vector2(176.4, 0)
+
+[node name="Wyjście_pocisków" parent="Głowa/Strzelający_wykrywacz_celów" index="3" unique_id=91041101]
+position = Vector2(11, 0)
+
+[editable path="Głowa/Strzelający_wykrywacz_celów"]

@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://ccptk6boieltn"]
+
+[ext_resource type="PackedScene" uid="uid://ckk5cxmcrphhq" path="res://Budynki/Energia/Elektrownia_Wzór.tscn" id="1_24e3a"]
+[ext_resource type="Script" uid="uid://c5cdtuqipq3nn" path="res://Budynki/Energia/elektrownia_węglowa.gd" id="2_24e3a"]
+[ext_resource type="Texture2D" uid="uid://cndxbp4gud1u0" path="res://Budynki/Energia/elektrownia_węglowa.png" id="2_lghch"]
+[ext_resource type="AudioStream" uid="uid://dm5rnclknben4" path="res://Dźwięki/elektrownia.wav" id="4_24e3a"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_63ard"]
+atlas = ExtResource("2_lghch")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_am5jt"]
+atlas = ExtResource("2_lghch")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0if3h"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_63ard")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_am5jt")
+}],
+"loop": false,
+"name": &"default",
+"speed": 0.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yhboh"]
+size = Vector2(16, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pwsgi"]
+size = Vector2(2, 2)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8n4vp"]
+size = Vector2(4, 4)
+
+[node name="Elektrownia_węglowa" unique_id=1127783481 instance=ExtResource("1_24e3a")]
+script = ExtResource("2_24e3a")
+maksymalna_liczba_procji_pawila = 5
+"ilość_energii_za_1_procję_pawila" = 150
+"maksymalny_przepływ_energii" = 150
+czas_pracy = 180
+identyfikator = 22
+"maksymalna_ilość_wytrzymałości" = 50
+
+[node name="Obudowa" parent="." index="0" unique_id=1732178398]
+sprite_frames = SubResource("SpriteFrames_0if3h")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1458337755]
+shape = SubResource("RectangleShape2D_yhboh")
+
+[node name="CollisionShape2D" parent="Blokada_surowców" parent_id_path=PackedInt32Array(1046570904) index="0" unique_id=1717329143]
+shape = SubResource("RectangleShape2D_pwsgi")
+
+[node name="Wejście_surowców" parent="." index="3" unique_id=1575467885]
+collision_mask = 2048
+
+[node name="CollisionShape2D" parent="Wejście_surowców" index="0" unique_id=1764392989]
+shape = SubResource("RectangleShape2D_8n4vp")
+
+[node name="Dźwięk_pracy" parent="." index="4" unique_id=119126445]
+stream = ExtResource("4_24e3a")
+volume_db = -10.0
+pitch_scale = 0.5
+autoplay = true
+max_distance = 200.0

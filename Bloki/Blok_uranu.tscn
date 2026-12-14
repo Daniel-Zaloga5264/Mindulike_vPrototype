@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cek8sa7lwpba1"]
+
+[ext_resource type="Texture2D" uid="uid://bay54vywebp8e" path="res://Interfejs/Dudzki/Bloki/blok_uranu.png" id="1"]
+[ext_resource type="PackedScene" uid="uid://b8qqonssktpna" path="res://Elementy_budynków/Blok_1_1.tscn" id="2"]
+
+[node name="Blok_uranu" unique_id=1468245123 instance=ExtResource("2")]
+identyfikator = 45
+"maksymalna_ilość_wytrzymałości" = 800
+
+[node name="Sprite2D" parent="." index="0" unique_id=1788983654]
+texture = ExtResource("1")

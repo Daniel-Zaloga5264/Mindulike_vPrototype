@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://d273wm80u3usm"]
+
+[ext_resource type="Texture2D" uid="uid://crsahtgmqkwas" path="res://Interfejs/Dudzki/Bloki/duży_blok_węgla.png" id="1"]
+[ext_resource type="PackedScene" path="res://Elementy_budynków/Blok_2_2.tscn" id="2"]
+
+[node name="Duży_blok_węgla" unique_id=1757751275 instance=ExtResource("2")]
+identyfikator = 51
+"maksymalna_ilość_wytrzymałości" = 80
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("1")

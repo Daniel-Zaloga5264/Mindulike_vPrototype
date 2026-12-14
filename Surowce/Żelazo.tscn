@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dir676os4kf78"]
+
+[ext_resource type="PackedScene" uid="uid://cgu6vb0tv7jd4" path="res://Surowce/Surowiec.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://c6xao1evis38n" path="res://Surowce/żelazo.png" id="2"]
+
+[node name="Żelazo" unique_id=2052472052 instance=ExtResource("1")]
+collision_layer = 9216
+
+[node name="Sprite2D" parent="." index="0" unique_id=2124644434]
+texture = ExtResource("2")

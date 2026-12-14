@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bbt483y3k16xc"]
+
+[ext_resource type="PackedScene" uid="uid://bd2xq71pjleat" path="res://Elementy_budynków/Struktura_z_przepływem_energii_i_wejściem_surowców.tscn" id="1_b4jaj"]
+
+[node name="Struktura_z_przepływem_energii_i_wejściem_surowców_i_dźwiękiem_pracy" unique_id=1127783481 instance=ExtResource("1_b4jaj")]
+
+[node name="Dźwięk_pracy" type="AudioStreamPlayer2D" parent="." index="4" unique_id=119126445]

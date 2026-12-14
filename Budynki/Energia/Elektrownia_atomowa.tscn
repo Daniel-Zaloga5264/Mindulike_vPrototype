@@ -1,0 +1,131 @@
+[gd_scene format=3 uid="uid://c7ogthjbcedlj"]
+
+[ext_resource type="Texture2D" uid="uid://d4ajufjeihcpn" path="res://Budynki/Energia/elektrownia_atomowa.png" id="1"]
+[ext_resource type="PackedScene" uid="uid://ckk5cxmcrphhq" path="res://Budynki/Energia/Elektrownia_Wzór.tscn" id="1_2qaej"]
+[ext_resource type="Script" uid="uid://b6hftx1fqkqpg" path="res://Budynki/Energia/elektrownia_atomowa.gd" id="2_svrxp"]
+[ext_resource type="AudioStream" uid="uid://dm5rnclknben4" path="res://Dźwięki/elektrownia.wav" id="4_2qaej"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dvm7n"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dse2g"]
+atlas = ExtResource("1")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fxsmm"]
+atlas = ExtResource("1")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6pej2"]
+atlas = ExtResource("1")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kbvuw"]
+atlas = ExtResource("1")
+region = Rect2(192, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hqn3q"]
+atlas = ExtResource("1")
+region = Rect2(240, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e648l"]
+atlas = ExtResource("1")
+region = Rect2(288, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sskoi"]
+atlas = ExtResource("1")
+region = Rect2(336, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bccr7"]
+atlas = ExtResource("1")
+region = Rect2(384, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_428ag"]
+atlas = ExtResource("1")
+region = Rect2(432, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1bvig"]
+atlas = ExtResource("1")
+region = Rect2(480, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_w1jqa"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dvm7n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dse2g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fxsmm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6pej2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kbvuw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hqn3q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e648l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sskoi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bccr7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_428ag")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1bvig")
+}],
+"loop": false,
+"name": &"default",
+"speed": 0.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cucpw"]
+size = Vector2(48, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1paax"]
+size = Vector2(34, 34)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tn8s2"]
+size = Vector2(36, 36)
+
+[node name="Elektrownia_atomowa" unique_id=1127783481 instance=ExtResource("1_2qaej")]
+script = ExtResource("2_svrxp")
+maksymalna_liczba_procji_pawila = 20
+"ilość_energii_za_1_procję_pawila" = 50
+"maksymalny_przepływ_energii" = 500
+czas_pracy = 240
+identyfikator = 23
+"maksymalna_ilość_wytrzymałości" = 200
+
+[node name="Obudowa" parent="." index="0" unique_id=1732178398]
+sprite_frames = SubResource("SpriteFrames_w1jqa")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1458337755]
+shape = SubResource("RectangleShape2D_cucpw")
+
+[node name="CollisionShape2D" parent="Blokada_surowców" parent_id_path=PackedInt32Array(1046570904) index="0" unique_id=1717329143]
+shape = SubResource("RectangleShape2D_1paax")
+
+[node name="Wejście_surowców" parent="." index="3" unique_id=1575467885]
+collision_mask = 32768
+
+[node name="CollisionShape2D" parent="Wejście_surowców" index="0" unique_id=1764392989]
+shape = SubResource("RectangleShape2D_tn8s2")
+
+[node name="Dźwięk_pracy" parent="." index="4" unique_id=119126445]
+stream = ExtResource("4_2qaej")
+volume_db = -5.0
+pitch_scale = 0.25
+autoplay = true
+max_distance = 200.0

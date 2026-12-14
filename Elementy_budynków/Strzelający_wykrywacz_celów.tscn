@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://3skh1lgf2oun"]
+
+[ext_resource type="Script" uid="uid://dyhmxxg5yp01t" path="res://Elementy_budynków/strzelający_wykrywacz_celów.gd" id="1_uoexh"]
+[ext_resource type="AudioStream" uid="uid://dr8x8h11m6qoc" path="res://Dźwięki/wystrzelenie_pocisku.wav" id="2_jkr3b"]
+
+[node name="Strzelający_wykrywacz_celów" type="Area2D" unique_id=1931155072]
+collision_layer = 0
+collision_mask = 0
+script = ExtResource("1_uoexh")
+metadata/_edit_group_ = true
+
+[node name="Zasięg_wykrywania" type="CollisionShape2D" parent="." unique_id=1749506203]
+
+[node name="Celownik1" type="RayCast2D" parent="." unique_id=298397309]
+position = Vector2(0, -1.2)
+target_position = Vector2(24, 0)
+
+[node name="Celownik2" type="RayCast2D" parent="." unique_id=952514857]
+position = Vector2(0, 1.2)
+target_position = Vector2(24, 0)
+
+[node name="Wyjście_pocisków" type="Node2D" parent="." unique_id=91041101]
+position = Vector2(16, 0)
+
+[node name="Dźwięk_wystrzału" type="AudioStreamPlayer2D" parent="." unique_id=1001187527]
+stream = ExtResource("2_jkr3b")
+max_distance = 400.0
+bus = &"SFX"

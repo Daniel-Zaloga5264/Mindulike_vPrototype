@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://238s6wxcim7t"]
+
+[ext_resource type="PackedScene" uid="uid://deiw6qt7fdy0d" path="res://Dźwięki/Dźwięk_wzór.tscn" id="1_8n48o"]
+[ext_resource type="AudioStream" uid="uid://byvc0q58dd84u" path="res://Dźwięki/demontowanie.wav" id="1_fij4y"]
+
+[node name="Dźwięk_demontowania" unique_id=1729360248 instance=ExtResource("1_8n48o")]
+stream = ExtResource("1_fij4y")

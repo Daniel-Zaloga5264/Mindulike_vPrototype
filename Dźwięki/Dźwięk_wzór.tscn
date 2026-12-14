@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://deiw6qt7fdy0d"]
+
+[ext_resource type="Script" uid="uid://cw62x0sc160pm" path="res://Dźwięki/dźwięk.gd" id="1_sbyrm"]
+
+[node name="Dźwięk_Wzór" type="AudioStreamPlayer2D" unique_id=1729360248]
+autoplay = true
+max_distance = 200.0
+bus = &"SFX"
+script = ExtResource("1_sbyrm")
+
+[connection signal="finished" from="." to="." method="_on_finished"]

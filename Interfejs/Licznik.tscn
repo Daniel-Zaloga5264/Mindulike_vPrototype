@@ -1,0 +1,107 @@
+[gd_scene format=3 uid="uid://b8qir40pgewx4"]
+
+[ext_resource type="Texture2D" uid="uid://dl4ho700rmx" path="res://Interfejs/Licznik_czasu/start.png" id="1_drodb"]
+[ext_resource type="Texture2D" uid="uid://cixcp7j41s7kb" path="res://Interfejs/Licznik_czasu/pauza.png" id="2_481ik"]
+[ext_resource type="PackedScene" uid="uid://bq7odtjb1cxo4" path="res://Interfejs/Tło_interfejsu.tscn" id="3_jb2i2"]
+[ext_resource type="Texture2D" uid="uid://cye6djt45igfh" path="res://Interfejs/Licznik_czasu/dalej.png" id="3_s2lr1"]
+
+[node name="Licznik" type="Control" unique_id=963621407]
+self_modulate = Color(1, 1, 1, 0.498039)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 182.0
+offset_bottom = 32.0
+metadata/_edit_group_ = true
+
+[node name="Licznik_czasu" type="Timer" parent="." unique_id=267669270]
+process_mode = 1
+process_callback = 0
+autostart = true
+
+[node name="Start" type="TextureButton" parent="." unique_id=531373954]
+layout_mode = 0
+offset_right = 32.0
+offset_bottom = 32.0
+focus_mode = 0
+texture_normal = ExtResource("1_drodb")
+
+[node name="Pauza" type="TextureButton" parent="." unique_id=2024224281]
+layout_mode = 0
+offset_right = 32.0
+offset_bottom = 32.0
+focus_mode = 0
+texture_normal = ExtResource("2_481ik")
+
+[node name="Tło_interfejsu" parent="." unique_id=166144683 instance=ExtResource("3_jb2i2")]
+layout_mode = 0
+offset_left = 32.0
+offset_right = 150.0
+offset_bottom = 32.0
+
+[node name="Czas" type="Label" parent="." unique_id=728833942]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 4.0
+offset_right = 64.0
+offset_bottom = 27.0
+text = "999"
+horizontal_alignment = 1
+
+[node name="Linia" type="Label" parent="." unique_id=249585289]
+layout_mode = 0
+offset_left = 61.0
+offset_top = 4.0
+offset_right = 70.0
+offset_bottom = 27.0
+text = "|"
+
+[node name="Liczba_czekających_wrogów" type="Label" parent="." unique_id=1179657981]
+layout_mode = 0
+offset_left = 69.0
+offset_top = 4.0
+offset_right = 97.0
+offset_bottom = 27.0
+text = "0"
+horizontal_alignment = 1
+
+[node name="Linia2" type="Label" parent="." unique_id=1626018967]
+layout_mode = 0
+offset_left = 94.0
+offset_top = 4.0
+offset_right = 103.0
+offset_bottom = 27.0
+text = "|"
+
+[node name="Fala" type="Label" parent="." unique_id=1097671368]
+layout_mode = 0
+offset_left = 102.0
+offset_top = 4.0
+offset_right = 121.0
+offset_bottom = 27.0
+text = "00"
+horizontal_alignment = 1
+
+[node name="Ukosnik" type="Label" parent="." unique_id=1994125915]
+layout_mode = 0
+offset_left = 118.0
+offset_top = 4.0
+offset_right = 129.0
+offset_bottom = 27.0
+text = " /"
+
+[node name="Liczba_fal" type="Label" parent="." unique_id=999055216]
+layout_mode = 0
+offset_left = 130.0
+offset_top = 4.0
+offset_right = 149.0
+offset_bottom = 27.0
+text = "11"
+horizontal_alignment = 1
+
+[node name="Następna_fala" type="TextureButton" parent="." unique_id=462006770]
+layout_mode = 0
+offset_left = 150.0
+offset_right = 182.0
+offset_bottom = 32.0
+focus_mode = 0
+texture_normal = ExtResource("3_s2lr1")

@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://crv5octyp7ooq"]
+
+[ext_resource type="PackedScene" uid="uid://dcsrujw532r3r" path="res://Pociski/Pocisk_Wzór.tscn" id="1_oixyd"]
+[ext_resource type="Texture2D" uid="uid://c53smernsta5e" path="res://Pociski/pocisk_wroga.png" id="2"]
+
+[node name="Pocisk_wroga" unique_id=1987986380 instance=ExtResource("1_oixyd")]
+texture = ExtResource("2")
+
+[node name="Area2D" parent="." index="0" unique_id=1679746554]
+collision_mask = 131139

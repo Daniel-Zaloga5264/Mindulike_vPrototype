@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://ckk5cxmcrphhq"]
+
+[ext_resource type="PackedScene" uid="uid://bbt483y3k16xc" path="res://Elementy_budynków/Struktura_z_przepływem_energii_i_wejściem_surowców_i_dźwiękiem_pracy.tscn" id="1_hethj"]
+[ext_resource type="AudioStream" uid="uid://dm5rnclknben4" path="res://Dźwięki/elektrownia.wav" id="2_8qafo"]
+
+[node name="Elektrownia_Wzór" unique_id=1127783481 instance=ExtResource("1_hethj")]
+
+[node name="Dźwięk_pracy" parent="." index="4" unique_id=119126445]
+stream = ExtResource("2_8qafo")
+autoplay = true
+max_distance = 200.0
+bus = &"SFX"

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cpnarnhd52afy"]
+
+[ext_resource type="Texture2D" uid="uid://c4h3om88d2w35" path="res://Interfejs/Panel/Przyciski_panelu/tło_panelu.png" id="1_5hcbc"]
+
+[node name="Tło_panelu" type="NinePatchRect" unique_id=156950309]
+offset_right = 32.0
+offset_bottom = 32.0
+texture = ExtResource("1_5hcbc")
+patch_margin_left = 8
+patch_margin_top = 8
+patch_margin_right = 8
+patch_margin_bottom = 8

@@ -1,0 +1,227 @@
+[gd_scene format=3 uid="uid://crkhdc6n33ebi"]
+
+[ext_resource type="PackedScene" uid="uid://cttmpo5nvbbsy" path="res://Budynki/Wiertnica_Wzór.tscn" id="1_au5d4"]
+[ext_resource type="Texture2D" uid="uid://fektixfvvvn2" path="res://Budynki/wiertnica_żelazna.png" id="2_d68pc"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xjar8"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kthx5"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uu8h5"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_68ivv"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cx65u"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x3kik"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_10onl"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kbipt"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rkasf"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ijtfm"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rne6w"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(320, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qqbph"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(352, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ygb3t"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(384, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h73nf"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(416, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1c7f0"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(448, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ovfdu"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(480, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kq72r"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(512, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eqc8h"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(544, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e7vp1"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(576, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tv1um"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(608, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dmdmr"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(640, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xd7x5"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(672, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bkf84"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(704, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xt6a1"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(736, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n4lpb"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(768, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nyk43"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(800, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lvfhc"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(832, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pndxn"]
+atlas = ExtResource("2_d68pc")
+region = Rect2(864, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4dyef"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xjar8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kthx5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uu8h5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_68ivv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cx65u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x3kik")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_10onl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kbipt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rkasf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ijtfm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rne6w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qqbph")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ygb3t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h73nf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1c7f0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ovfdu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kq72r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eqc8h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e7vp1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tv1um")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dmdmr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xd7x5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bkf84")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xt6a1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n4lpb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nyk43")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lvfhc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pndxn")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jilsk"]
+size = Vector2(32, 32)
+
+[node name="Wiertnica_żelazna" unique_id=1127783481 instance=ExtResource("1_au5d4")]
+"maksymalna_ilość_surowców" = 5
+czas_pracy = 60
+"przepływ_energii" = 150
+identyfikator = 12
+"maksymalna_ilość_wytrzymałości" = 300
+
+[node name="Obudowa" parent="." index="0" unique_id=1803063989]
+sprite_frames = SubResource("SpriteFrames_4dyef")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1826947948]
+shape = SubResource("RectangleShape2D_jilsk")
+
+[node name="Pole_wiertła" parent="." index="3" unique_id=1930142690]
+collision_mask = 47104

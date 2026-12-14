@@ -1,0 +1,374 @@
+[gd_scene format=3 uid="uid://c2rbalvrti066"]
+
+[ext_resource type="PackedScene" uid="uid://bq7odtjb1cxo4" path="res://Interfejs/Tło_interfejsu.tscn" id="1_naotm"]
+[ext_resource type="Texture2D" uid="uid://cwemhgxle5b7t" path="res://Interfejs/pomoc.png" id="2_witsj"]
+[ext_resource type="Texture2D" uid="uid://bluh232ix64u2" path="res://Interfejs/Panel/Przyciski_panelu/anulowanie.png" id="3_kiaro"]
+[ext_resource type="Texture2D" uid="uid://cggexxvrfsp6g" path="res://Interfejs/Menu/panel.png" id="4_7m5s4"]
+[ext_resource type="Texture2D" uid="uid://dqofeli8w1086" path="res://Interfejs/wyjście_z_gry.png" id="4_bp4h7"]
+[ext_resource type="Texture2D" uid="uid://df84800aox2nw" path="res://Interfejs/Menu/dźwięk.png" id="4_mg0t7"]
+[ext_resource type="Texture2D" uid="uid://bamh4jtnhkpvj" path="res://Interfejs/Menu/pełny_ekran.png" id="5_mpf4n"]
+[ext_resource type="Texture2D" uid="uid://dwpm8wd67vq21" path="res://Interfejs/Menu/poprzedni.png" id="5_sl2pu"]
+[ext_resource type="Texture2D" uid="uid://003mxwjv3fk8" path="res://Interfejs/Menu/okno.png" id="6_c5rfd"]
+[ext_resource type="Texture2D" uid="uid://c53rr1hfbdyoc" path="res://Interfejs/Menu/rozdzielczość.png" id="6_mpf4n"]
+[ext_resource type="Texture2D" uid="uid://clwe6a0km5cuo" path="res://Interfejs/Menu/następny.png" id="7_c5rfd"]
+[ext_resource type="Texture2D" uid="uid://capd8bngllb6h" path="res://Interfejs/Menu/pytanie.png" id="9_7m5s4"]
+[ext_resource type="Texture2D" uid="uid://vjkqrn04b14p" path="res://Interfejs/reset_gry.png" id="12_c5rfd"]
+
+[node name="Menu" type="Control" unique_id=1138045274]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 256.0
+offset_bottom = 256.0
+
+[node name="Reset_gry" type="TextureButton" parent="." unique_id=306576388]
+visible = false
+layout_mode = 0
+offset_left = 112.0
+offset_top = 112.0
+offset_right = 144.0
+offset_bottom = 144.0
+focus_mode = 0
+texture_normal = ExtResource("12_c5rfd")
+
+[node name="Panel" parent="." unique_id=166144683 instance=ExtResource("1_naotm")]
+visible = false
+layout_mode = 0
+offset_right = 256.0
+offset_bottom = 256.0
+
+[node name="Pomoc_Przycisk" type="TextureButton" parent="Panel" unique_id=2115838731]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 48.0
+offset_bottom = 48.0
+focus_mode = 0
+texture_normal = ExtResource("2_witsj")
+
+[node name="O_grze_Przycisk" type="TextureButton" parent="Panel" unique_id=1245481053]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 16.0
+offset_right = 96.0
+offset_bottom = 48.0
+focus_mode = 0
+texture_normal = ExtResource("4_7m5s4")
+
+[node name="Ukrycie_menu" type="TextureButton" parent="Panel" unique_id=2046794534]
+layout_mode = 0
+offset_left = 208.0
+offset_top = 16.0
+offset_right = 240.0
+offset_bottom = 48.0
+focus_mode = 0
+texture_normal = ExtResource("3_kiaro")
+
+[node name="Dźwięk" type="TextureRect" parent="Panel" unique_id=286572929]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 64.0
+offset_right = 72.0
+offset_bottom = 96.0
+texture = ExtResource("4_mg0t7")
+
+[node name="Dźwięk_Suwak" type="HSlider" parent="Panel" unique_id=1176389520]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 64.0
+offset_right = 232.0
+offset_bottom = 96.0
+max_value = 1.0
+step = 0.0
+value = 1.0
+
+[node name="Pełny_ekran" type="TextureButton" parent="Panel" unique_id=1665534681]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 160.0
+offset_right = 72.0
+offset_bottom = 192.0
+focus_mode = 0
+texture_normal = ExtResource("5_mpf4n")
+
+[node name="Tryb_okna" type="TextureButton" parent="Panel" unique_id=1602502151]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 160.0
+offset_right = 72.0
+offset_bottom = 192.0
+focus_mode = 0
+texture_normal = ExtResource("6_c5rfd")
+
+[node name="Poprzednia_rozdzielczość" type="TextureButton" parent="Panel" unique_id=1405518834]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 112.0
+offset_right = 48.0
+offset_bottom = 144.0
+focus_mode = 0
+texture_normal = ExtResource("5_sl2pu")
+
+[node name="Wybranie_rozdzielczości" type="TextureButton" parent="Panel" unique_id=987118696]
+layout_mode = 0
+offset_left = 160.0
+offset_top = 160.0
+offset_right = 192.0
+offset_bottom = 192.0
+focus_mode = 0
+texture_normal = ExtResource("6_mpf4n")
+
+[node name="Następna_rozdzielczość" type="TextureButton" parent="Panel" unique_id=690660801]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 112.0
+offset_right = 96.0
+offset_bottom = 144.0
+focus_mode = 0
+texture_normal = ExtResource("7_c5rfd")
+
+[node name="Rozdzielczość_Szerokość" type="Label" parent="Panel" unique_id=1683008560]
+layout_mode = 0
+offset_left = 104.0
+offset_top = 104.0
+offset_right = 146.66667
+offset_bottom = 136.0
+scale = Vector2(1.5, 1.5)
+text = "0000"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Ukośnik" type="Label" parent="Panel" unique_id=1049803878]
+layout_mode = 0
+offset_left = 168.0
+offset_top = 104.0
+offset_right = 178.66666
+offset_bottom = 136.0
+scale = Vector2(1.5, 1.5)
+text = "/"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Rozdzielczość_Wysokość" type="Label" parent="Panel" unique_id=2136716179]
+layout_mode = 0
+offset_left = 184.0
+offset_top = 104.0
+offset_right = 226.66667
+offset_bottom = 136.0
+scale = Vector2(1.5, 1.5)
+text = "0000"
+vertical_alignment = 1
+
+[node name="Wyjście_z_gry" type="TextureButton" parent="Panel" unique_id=1846858923]
+layout_mode = 0
+offset_left = 112.0
+offset_top = 208.0
+offset_right = 144.0
+offset_bottom = 240.0
+focus_mode = 0
+texture_normal = ExtResource("4_bp4h7")
+
+[node name="Pytanie_wyjścia" parent="Panel" unique_id=620663052 instance=ExtResource("1_naotm")]
+visible = false
+layout_mode = 0
+offset_left = 72.0
+offset_top = 72.0
+offset_right = 184.0
+offset_bottom = 184.0
+metadata/_edit_group_ = true
+
+[node name="Pytanie" type="TextureRect" parent="Panel/Pytanie_wyjścia" unique_id=220271082]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 48.0
+offset_bottom = 48.0
+texture = ExtResource("9_7m5s4")
+
+[node name="Ukrycie_wyjścia" type="TextureButton" parent="Panel/Pytanie_wyjścia" unique_id=1540160794]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 16.0
+offset_right = 96.0
+offset_bottom = 48.0
+texture_normal = ExtResource("3_kiaro")
+
+[node name="Wyjść_z_gry" type="TextureButton" parent="Panel/Pytanie_wyjścia" unique_id=1409950331]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 64.0
+offset_right = 72.0
+offset_bottom = 96.0
+texture_normal = ExtResource("4_bp4h7")
+
+[node name="Pomoc1" parent="." unique_id=1199684810 instance=ExtResource("1_naotm")]
+visible = false
+layout_mode = 0
+offset_left = -68.0
+offset_top = -8.0
+offset_right = 324.0
+offset_bottom = 264.0
+metadata/_edit_group_ = true
+
+[node name="Tekst" type="Label" parent="Pomoc1" unique_id=1345203949]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 384.0
+offset_bottom = 272.0
+text = "LMB / ARROWKEYS - motion of camera.
+RMB - canceling building/dismantling.
+M - opening and closing panel of building.
+N - turning off/on of dismantling.
+B - canceling.
+V - building.
+C - turning in right.
+X - turning in left.
+Q, W, A, S, Z - choosing group of structures.
+1, 2, 3, 4, 5 - choosing structure."
+
+[node name="Ukrycie_Pomoc" type="TextureButton" parent="Pomoc1" unique_id=2108194608]
+layout_mode = 0
+offset_left = 344.0
+offset_top = 16.0
+offset_right = 376.0
+offset_bottom = 48.0
+focus_mode = 0
+texture_normal = ExtResource("3_kiaro")
+
+[node name="Następna_strona_Pomoc" type="TextureButton" parent="Pomoc1" unique_id=2057117648]
+layout_mode = 0
+offset_left = 344.0
+offset_top = 224.0
+offset_right = 376.0
+offset_bottom = 256.0
+focus_mode = 0
+texture_normal = ExtResource("7_c5rfd")
+
+[node name="Pomoc2" parent="." unique_id=496785545 instance=ExtResource("1_naotm")]
+visible = false
+layout_mode = 0
+offset_left = -68.0
+offset_top = -8.0
+offset_right = 324.0
+offset_bottom = 264.0
+metadata/_edit_group_ = true
+
+[node name="Tekst" type="Label" parent="Pomoc2" unique_id=1631563817]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 384.0
+offset_bottom = 192.0
+text = "P - Menu
+SPACEBAR - stopping/releasing time.
+ I - summoning next wave of enemies.
+T - turning off/on visibility of points of energy.
+Y - turning off/on visibility of cannons.
+H - help.
+O -  turning off/on button of reset of game."
+
+[node name="Ukrycie_Pomoc" type="TextureButton" parent="Pomoc2" unique_id=749264003]
+layout_mode = 0
+offset_left = 344.0
+offset_top = 16.0
+offset_right = 376.0
+offset_bottom = 48.0
+focus_mode = 0
+texture_normal = ExtResource("3_kiaro")
+
+[node name="Poprzednia_strona_Pomoc" type="TextureButton" parent="Pomoc2" unique_id=1717855991]
+layout_mode = 0
+offset_left = 344.0
+offset_top = 224.0
+offset_right = 376.0
+offset_bottom = 256.0
+focus_mode = 0
+texture_normal = ExtResource("5_sl2pu")
+
+[node name="O_grze1" parent="." unique_id=1909871901 instance=ExtResource("1_naotm")]
+visible = false
+layout_mode = 0
+offset_left = -68.0
+offset_top = -8.0
+offset_right = 324.0
+offset_bottom = 264.0
+metadata/_edit_group_ = true
+
+[node name="Tekst" type="Label" parent="O_grze1" unique_id=520361318]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 384.0
+offset_bottom = 272.0
+text = "Title of game:
+Mindulike vPrototype
+
+Author:
+Daniel Załoga
+
+Programs:
+Godot 4.6.3.stable
+Piskel v0.14.0
+Audacity 3.7.9"
+horizontal_alignment = 1
+
+[node name="Ukrycie_O_grze" type="TextureButton" parent="O_grze1" unique_id=2133917333]
+layout_mode = 0
+offset_left = 344.0
+offset_top = 16.0
+offset_right = 376.0
+offset_bottom = 48.0
+focus_mode = 0
+texture_normal = ExtResource("3_kiaro")
+
+[node name="Następna_strona_O_grze" type="TextureButton" parent="O_grze1" unique_id=126710326]
+layout_mode = 0
+offset_left = 344.0
+offset_top = 224.0
+offset_right = 376.0
+offset_bottom = 256.0
+focus_mode = 0
+texture_normal = ExtResource("7_c5rfd")
+
+[node name="O_grze2" parent="." unique_id=554805343 instance=ExtResource("1_naotm")]
+visible = false
+layout_mode = 0
+offset_left = -68.0
+offset_top = -8.0
+offset_right = 324.0
+offset_bottom = 264.0
+metadata/_edit_group_ = true
+
+[node name="Tekst" type="Label" parent="O_grze2" unique_id=544750632]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 384.0
+offset_bottom = 240.0
+text = "Website:
+https://github.com/Daniel-Zaloga5264
+
+License:
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+Copyright (C) 2022-2024, 2026 Daniel Załoga"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Ukrycie_O_grze" type="TextureButton" parent="O_grze2" unique_id=1101535563]
+layout_mode = 0
+offset_left = 344.0
+offset_top = 16.0
+offset_right = 376.0
+offset_bottom = 48.0
+focus_mode = 0
+texture_normal = ExtResource("3_kiaro")
+
+[node name="Poprzednia_strona_O_grze" type="TextureButton" parent="O_grze2" unique_id=412218187]
+layout_mode = 0
+offset_left = 344.0
+offset_top = 224.0
+offset_right = 376.0
+offset_bottom = 256.0
+focus_mode = 0
+texture_normal = ExtResource("5_sl2pu")

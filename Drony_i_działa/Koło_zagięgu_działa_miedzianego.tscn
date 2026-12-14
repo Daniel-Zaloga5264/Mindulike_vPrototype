@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ecf3w6lg4le6"]
+
+[ext_resource type="Texture2D" uid="uid://bo3yryb201vou" path="res://Drony_i_działa/d_m_176.png" id="1_d3deh"]
+
+[node name="Koło_zagięgu_działa_miedzianego" type="Sprite2D" unique_id=1378071370]
+texture = ExtResource("1_d3deh")

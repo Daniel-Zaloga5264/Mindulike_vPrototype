@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dcsrujw532r3r"]
+
+[ext_resource type="Script" uid="uid://n1xri5wiucav" path="res://Drony_i_działa/pocisk.gd" id="1_dpp1u"]
+[ext_resource type="AudioStream" uid="uid://b6kiui6e5gvl8" path="res://Dźwięki/uderzenie.wav" id="2_6wuor"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_dtic6"]
+radius = 2.0
+
+[node name="Pocisk_Wzór" type="Sprite2D" unique_id=1987986380]
+script = ExtResource("1_dpp1u")
+"szybkość" = 3.5
+czas_istnienia = 120
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1679746554]
+collision_layer = 0
+collision_mask = 131073
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=679038067]
+shape = SubResource("CircleShape2D_dtic6")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1998329315]
+stream = ExtResource("2_6wuor")
+max_distance = 400.0

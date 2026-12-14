@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://ci1q2s7iwgaan"]
+
+[node name="Struktura_z_przepływem_energii" type="StaticBody2D" unique_id=1127783481]
+collision_layer = 34
+collision_mask = 0
+
+[node name="Obudowa" type="AnimatedSprite2D" parent="." unique_id=1732178398]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1458337755]
+
+[node name="Blokada_surowców" type="StaticBody2D" parent="." unique_id=1046570904]
+collision_layer = 4
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Blokada_surowców" unique_id=1717329143]

@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://tmctwouyd3i4"]
+
+[ext_resource type="PackedScene" uid="uid://bd2xq71pjleat" path="res://Elementy_budynków/Struktura_z_przepływem_energii_i_wejściem_surowców.tscn" id="1_0b3q8"]
+[ext_resource type="Script" uid="uid://dc1a07rcp672h" path="res://Drony_i_działa/działo_podstawa.gd" id="2_2n8ig"]
+[ext_resource type="Script" uid="uid://dk586dcf7n8it" path="res://Drony_i_działa/działo_głowa.gd" id="3_sbgno"]
+[ext_resource type="PackedScene" uid="uid://3skh1lgf2oun" path="res://Elementy_budynków/Strzelający_wykrywacz_celów.tscn" id="4_160or"]
+
+[node name="Działo_Wzór" unique_id=1127783481 instance=ExtResource("1_0b3q8")]
+z_index = -2
+script = ExtResource("2_2n8ig")
+czas_pracy = 60
+rola_energetyczna = 3
+metadata/_edit_group_ = true
+
+[node name="Głowa" type="Sprite2D" parent="." index="4" unique_id=277323823]
+z_index = 2
+script = ExtResource("3_sbgno")
+
+[node name="Strzelający_wykrywacz_celów" parent="Głowa" index="0" unique_id=1931155072 instance=ExtResource("4_160or")]
+collision_mask = 256
+
+[node name="Celownik1" parent="Głowa/Strzelający_wykrywacz_celów" index="1" unique_id=298397309]
+collision_mask = 257
+
+[node name="Celownik2" parent="Głowa/Strzelający_wykrywacz_celów" index="2" unique_id=952514857]
+collision_mask = 257
+
+[editable path="Głowa/Strzelający_wykrywacz_celów"]

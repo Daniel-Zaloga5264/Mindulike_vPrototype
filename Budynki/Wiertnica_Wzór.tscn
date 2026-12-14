@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://cttmpo5nvbbsy"]
+
+[ext_resource type="Script" uid="uid://dgefx8g3gc4kc" path="res://Budynki/wiertnica.gd" id="2_5si4s"]
+[ext_resource type="PackedScene" uid="uid://d2dlmpbcj7vo8" path="res://Elementy_budynków/Wyjście_surowców.tscn" id="2_ha6fa"]
+[ext_resource type="AudioStream" uid="uid://c8rg6boa0gcmr" path="res://Dźwięki/wiertnica.wav" id="3_yucjn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_axhj6"]
+size = Vector2(32, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tcydb"]
+size = Vector2(8, 8)
+
+[node name="Wiertnica_Wzór" type="StaticBody2D" unique_id=2108179183]
+collision_layer = 38
+collision_mask = 0
+script = ExtResource("2_5si4s")
+rola_energetyczna = 3
+metadata/_edit_group_ = true
+
+[node name="Obudowa" type="AnimatedSprite2D" parent="." unique_id=1803063989]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1826947948]
+shape = SubResource("RectangleShape2D_axhj6")
+
+[node name="Wyjście_surowców" parent="." unique_id=505936345 instance=ExtResource("2_ha6fa")]
+position = Vector2(-8, -24)
+
+[node name="Pole_wiertła" type="Area2D" parent="." unique_id=1930142690]
+position = Vector2(-8, 8)
+collision_layer = 0
+collision_mask = 14336
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pole_wiertła" unique_id=1370383160]
+shape = SubResource("RectangleShape2D_tcydb")
+
+[node name="Dźwięk_pracy" type="AudioStreamPlayer2D" parent="." unique_id=68066606]
+stream = ExtResource("3_yucjn")
+volume_db = -20.0
+autoplay = true
+max_distance = 600.0
+bus = &"SFX"

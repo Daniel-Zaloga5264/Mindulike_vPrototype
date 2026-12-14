@@ -1,0 +1,102 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Mindulike_vPrototype"
+run/main_scene="uid://c48526nmdvnjb"
+config/features=PackedStringArray("4.6")
+run/max_fps=60
+config/icon="res://Mindulike_vPrototype/icon.png"
+
+[audio]
+
+buses/default_bus_layout="uid://cxxfi5rxcvnjf"
+driver/mix_rate=48000
+
+[autoload]
+
+Skrypt_Globalny="*uid://yyho783w61p0"
+
+[debug]
+
+shapes/navigation/2d/geometry_face_color=Color(0.6313726, 0.32156864, 0, 1)
+settings/fps/force_fps=60
+
+[display]
+
+window/size/viewport_width=800
+window/size/viewport_height=600
+window/size/window_width_override=800
+window/size/window_height_override=600
+
+[gui]
+
+common/drop_mouse_on_gui_input_disabled=true
+
+[importer_defaults]
+
+texture={
+"compress/bptc_ldr": 0,
+"compress/hdr_mode": 0,
+"compress/lossy_quality": 0.7,
+"compress/mode": 0,
+"compress/normal_map": 0,
+"detect_3d": false,
+"flags/anisotropic": false,
+"flags/filter": false,
+"flags/mipmaps": false,
+"flags/repeat": 0,
+"flags/srgb": 2,
+"process/HDR_as_SRGB": false,
+"process/fix_alpha_border": false,
+"process/invert_color": false,
+"process/normal_map_invert_y": false,
+"process/premult_alpha": false,
+"size_limit": 0,
+"stream": false,
+"svg/scale": 1.0
+}
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+pointing/emulate_mouse_from_touch=false
+
+[layer_names]
+
+2d_physics/layer_1="Teren"
+2d_physics/layer_2="Struktura"
+2d_physics/layer_3="Blokada_surowców"
+2d_physics/layer_4="Wyjście_surowców"
+2d_physics/layer_5="Punkt_energii"
+2d_physics/layer_6="Niepunkt_energii"
+2d_physics/layer_7="Gracz"
+2d_physics/layer_8="Pocisk_gracza"
+2d_physics/layer_9="Wróg"
+2d_physics/layer_10="Pocisk_wroga"
+2d_physics/layer_11="Surowiec"
+2d_physics/layer_12="Węgiel"
+2d_physics/layer_13="Miedź"
+2d_physics/layer_14="Żelazo"
+2d_physics/layer_15="Stal"
+2d_physics/layer_16="Uran"
+2d_physics/layer_17="Wyjście_wrogów"
+2d_physics/layer_18="Granica_mapy"
+
+[physics]
+
+common/max_physics_steps_per_frame=60
+common/physics_jitter_fix=0.0
+common/enable_pause_aware_picking=true
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0

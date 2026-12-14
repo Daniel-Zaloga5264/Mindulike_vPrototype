@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cb86lwt3ychk0"]
+
+[ext_resource type="PackedScene" uid="uid://cgu6vb0tv7jd4" path="res://Surowce/Surowiec.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://duevgg4ey4wve" path="res://Surowce/stal.png" id="2"]
+
+[node name="Stal" unique_id=1569646124 instance=ExtResource("1")]
+collision_layer = 17408
+
+[node name="Sprite2D" parent="." index="0" unique_id=2124644434]
+texture = ExtResource("2")

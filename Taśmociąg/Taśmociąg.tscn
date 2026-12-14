@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://wm7v2ujm8o78"]
+
+[ext_resource type="Script" uid="uid://i4dkgik52m5i" path="res://Taśmociąg/taśmociąg.gd" id="1_bdrf0"]
+[ext_resource type="Texture2D" uid="uid://2kjc52w7sy53" path="res://Taśmociąg/taśmociąg.png" id="2_evpao"]
+
+[sub_resource type="AtlasTexture" id="1"]
+atlas = ExtResource("2_evpao")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="2"]
+atlas = ExtResource("2_evpao")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="3"]
+atlas = ExtResource("2_evpao")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="4"]
+atlas = ExtResource("2_evpao")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("1")
+}, {
+"duration": 1.0,
+"texture": SubResource("2")
+}, {
+"duration": 1.0,
+"texture": SubResource("3")
+}, {
+"duration": 1.0,
+"texture": SubResource("4")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="7"]
+size = Vector2(16, 16)
+
+[sub_resource type="RectangleShape2D" id="8"]
+size = Vector2(20, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jodfs"]
+
+[node name="Taśmociąg" type="StaticBody2D" unique_id=773477510]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("1_bdrf0")
+identyfikator = 13
+"maksymalna_ilość_wytrzymałości" = 20
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=402608899]
+position = Vector2(-8, -8)
+sprite_frames = SubResource("5")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1758605512]
+shape = SubResource("7")
+
+[node name="Bok" type="StaticBody2D" parent="." unique_id=412851735]
+position = Vector2(-8, 0)
+rotation = 1.5707964
+collision_layer = 4
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Bok" unique_id=1485085496]
+shape = SubResource("8")
+one_way_collision = true
+
+[node name="Bok2" type="StaticBody2D" parent="." unique_id=755783106]
+position = Vector2(8, 0)
+rotation = -1.5707964
+collision_layer = 4
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Bok2" unique_id=1086793934]
+shape = SubResource("8")
+one_way_collision = true
+
+[node name="Kierunek_tasmociągu" type="Area2D" parent="." unique_id=1340779116]
+collision_layer = 1024
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Kierunek_tasmociągu" unique_id=346652840]
+shape = SubResource("RectangleShape2D_jodfs")

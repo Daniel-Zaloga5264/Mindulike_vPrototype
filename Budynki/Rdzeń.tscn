@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://clb7des2venk3"]
+
+[ext_resource type="Texture2D" uid="uid://buqxwohbypkmd" path="res://Budynki/rdzeń.png" id="1"]
+[ext_resource type="PackedScene" uid="uid://bd2xq71pjleat" path="res://Elementy_budynków/Struktura_z_przepływem_energii_i_wejściem_surowców.tscn" id="1_22su7"]
+[ext_resource type="PackedScene" uid="uid://dr4ev2ru2xoaj" path="res://Elementy_budynków/Wejście_surowców_3_na_3_.tscn" id="2"]
+[ext_resource type="Script" uid="uid://btuy2gbbh0qn5" path="res://Budynki/rdzeń.gd" id="3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ostuq"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2qlk3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ostuq")
+}],
+"loop": false,
+"name": &"default",
+"speed": 0.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_22su7"]
+size = Vector2(48, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4ga1q"]
+size = Vector2(33, 33)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mpk4e"]
+size = Vector2(35, 35)
+
+[node name="Rdzeń" unique_id=1127783481 instance=ExtResource("1_22su7")]
+script = ExtResource("3")
+"maksymalna_ilość_surowców" = 300
+"przepływ_energii" = 300
+identyfikator = 1
+"maksymalna_ilość_wytrzymałości" = 500
+
+[node name="Obudowa" parent="." index="0" unique_id=1732178398]
+sprite_frames = SubResource("SpriteFrames_2qlk3")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1458337755]
+shape = SubResource("RectangleShape2D_22su7")
+
+[node name="CollisionShape2D" parent="Blokada_surowców" parent_id_path=PackedInt32Array(1046570904) index="0" unique_id=1717329143]
+shape = SubResource("RectangleShape2D_4ga1q")
+
+[node name="Wejście_surowców" parent="." index="3" unique_id=1575467885]
+collision_mask = 2048
+
+[node name="CollisionShape2D" parent="Wejście_surowców" index="0" unique_id=1764392989]
+shape = SubResource("RectangleShape2D_mpk4e")
+
+[node name="Wejście_surowców_3_na_3_2" parent="." index="4" unique_id=301662043 instance=ExtResource("2")]
+collision_mask = 4096
+
+[node name="Wejście_surowców_3_na_3_3" parent="." index="5" unique_id=155232254 instance=ExtResource("2")]
+collision_mask = 8192
+
+[node name="Wejście_surowców_3_na_3_4" parent="." index="6" unique_id=1897413335 instance=ExtResource("2")]
+collision_mask = 16384
+
+[node name="Wejście_surowców_3_na_3_5" parent="." index="7" unique_id=1440618735 instance=ExtResource("2")]
+collision_mask = 32768
+
+[connection signal="body_entered" from="Wejście_surowców" to="." method="_on_wejście_surowców_body_entered"]
+[connection signal="body_entered" from="Wejście_surowców_3_na_3_2" to="." method="_on_wejście_surowców_3_na_3_2_body_entered"]
+[connection signal="body_entered" from="Wejście_surowców_3_na_3_3" to="." method="_on_wejście_surowców_3_na_3_3_body_entered"]
+[connection signal="body_entered" from="Wejście_surowców_3_na_3_4" to="." method="_on_wejście_surowców_3_na_3_4_body_entered"]
+[connection signal="body_entered" from="Wejście_surowców_3_na_3_5" to="." method="_on_wejście_surowców_3_na_3_5_body_entered"]

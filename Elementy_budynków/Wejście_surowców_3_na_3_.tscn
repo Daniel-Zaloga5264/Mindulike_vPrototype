@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dr4ev2ru2xoaj"]
+
+[sub_resource type="RectangleShape2D" id="1"]
+size = Vector2(35, 35)
+
+[node name="Wejście_surowców_3_na_3_" type="Area2D" unique_id=284650624]
+collision_layer = 0
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=978961338]
+shape = SubResource("1")

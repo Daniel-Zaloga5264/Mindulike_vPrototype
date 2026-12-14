@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://ct4ylr0ygfkt1"]
+
+[ext_resource type="PackedScene" uid="uid://b8i5tsh878itu" path="res://Drony_i_działa/Wróg.tscn" id="1_lx22b"]
+
+[node name="Super_wróg" unique_id=786823868 instance=ExtResource("1_lx22b")]
+"niezwyciężony" = true
+"maksymalna_ilość_wytrzymałości" = 999
+
+[node name="Ciało" parent="." index="0" unique_id=1703803034]
+self_modulate = Color(1, 0, 0, 1)
+
+[node name="Strzelający_wykrywacz_celów" parent="Ciało" index="0" unique_id=1931155072]
+"siła_ataku" = 999
+"czas_ładowania_ataku" = 1
+
+[editable path="Ciało/Strzelający_wykrywacz_celów"]

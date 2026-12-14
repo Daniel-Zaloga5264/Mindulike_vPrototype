@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://b8i5tsh878itu"]
+
+[ext_resource type="Texture2D" uid="uid://c8uc6a6b3otbd" path="res://Drony_i_działa/wróg.png" id="1"]
+[ext_resource type="Script" uid="uid://dk358d44tg17l" path="res://Drony_i_działa/wróg_ruszacz_ciała.gd" id="1_5kdxo"]
+[ext_resource type="Script" uid="uid://c14mbnlvrpuwq" path="res://Drony_i_działa/wróg_ciało.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://3skh1lgf2oun" path="res://Elementy_budynków/Strzelający_wykrywacz_celów.tscn" id="4_55kfr"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5kdxo"]
+radius = 56.0
+
+[sub_resource type="CircleShape2D" id="7"]
+radius = 7.8
+
+[sub_resource type="RectangleShape2D" id="8"]
+size = Vector2(2, 15)
+
+[node name="Wróg" type="CharacterBody2D" unique_id=786823868]
+collision_layer = 256
+collision_mask = 259
+motion_mode = 1
+platform_on_leave = 2
+script = ExtResource("1_5kdxo")
+"maksymalna_ilość_wytrzymałości" = 50
+"szybkość" = 1.0
+metadata/_edit_group_ = true
+
+[node name="Ciało" type="Sprite2D" parent="." unique_id=1703803034]
+texture = ExtResource("1")
+script = ExtResource("2")
+"szybkość_obracania_się" = 0.125
+metadata/_edit_group_ = true
+
+[node name="Strzelający_wykrywacz_celów" parent="Ciało" unique_id=1931155072 instance=ExtResource("4_55kfr")]
+collision_mask = 66
+wykrywacz_jest_w_wrogu = true
+"siła_ataku" = 10
+"czas_ładowania_ataku" = 30
+"współrzędne_wyjścia_pocisków" = Array[Vector2]([Vector2(6, 0)])
+
+[node name="Zasięg_wykrywania" parent="Ciało/Strzelający_wykrywacz_celów" index="0" unique_id=1749506203]
+shape = SubResource("CircleShape2D_5kdxo")
+
+[node name="Celownik1" parent="Ciało/Strzelający_wykrywacz_celów" index="1" unique_id=298397309]
+target_position = Vector2(56.4, 0)
+collision_mask = 67
+
+[node name="Celownik2" parent="Ciało/Strzelający_wykrywacz_celów" index="2" unique_id=952514857]
+target_position = Vector2(56.4, 0)
+collision_mask = 67
+
+[node name="Wyjście_pocisków" parent="Ciało/Strzelający_wykrywacz_celów" index="3" unique_id=91041101]
+position = Vector2(6, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1069262878]
+shape = SubResource("7")
+
+[node name="Wykrywacz_obiektów" type="Area2D" parent="." unique_id=484018431]
+position = Vector2(9, 0)
+collision_layer = 0
+collision_mask = 258
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wykrywacz_obiektów" unique_id=364046336]
+shape = SubResource("8")
+
+[editable path="Ciało/Strzelający_wykrywacz_celów"]

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bq7odtjb1cxo4"]
+
+[ext_resource type="Texture2D" uid="uid://bhmm1adqsk38d" path="res://Interfejs/tło_surowców.png" id="1_rblth"]
+
+[node name="Tło_interfejsu" type="TextureRect" unique_id=166144683]
+self_modulate = Color(1, 1, 1, 0.498039)
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_rblth")

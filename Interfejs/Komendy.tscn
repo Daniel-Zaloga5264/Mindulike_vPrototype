@@ -1,0 +1,412 @@
+[gd_scene format=3 uid="uid://tocqpx86pa1m"]
+
+[ext_resource type="Texture2D" uid="uid://b62a7epf8g5uf" path="res://Interfejs/Panel/Przyciski_panelu/otworzenie_panelu.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://c4h3om88d2w35" path="res://Interfejs/Panel/Przyciski_panelu/tło_panelu.png" id="4_47go6"]
+[ext_resource type="Script" uid="uid://dw8o23m873gj7" path="res://Interfejs/komendy.gd" id="6"]
+[ext_resource type="Texture2D" uid="uid://bwmatkkawu84k" path="res://Interfejs/Panel/Przyciski_panelu/grupa_przetwarzanie.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://bjirygkn38ogg" path="res://Interfejs/Panel/Przyciski_panelu/grupa_energia.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://cw7mp3mg5tmin" path="res://Interfejs/Panel/Przyciski_panelu/grupa_działa.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://dswwt7jgci5me" path="res://Interfejs/Panel/Przyciski_panelu/grupa_duże_bloki.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://1p7sndcuxoqt" path="res://Interfejs/Panel/Przyciski_panelu/zamykanie_panelu.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://c8qakpxxrff5r" path="res://Interfejs/Panel/Przyciski_panelu/grupa_małe_bloki.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://bhmm1adqsk38d" path="res://Interfejs/tło_surowców.png" id="31"]
+[ext_resource type="Texture2D" uid="uid://bgduy5juf0nu8" path="res://Interfejs/Panel/Przyciski_panelu/obrócenie.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://bluh232ix64u2" path="res://Interfejs/Panel/Przyciski_panelu/anulowanie.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://bpu6ufgai71ed" path="res://Interfejs/Panel/Przyciski_panelu/wybudowanie.png" id="34"]
+[ext_resource type="PackedScene" uid="uid://cn1pd5th4r474" path="res://Interfejs/Cena_w_surowcach.tscn" id="34_4psxx"]
+[ext_resource type="Texture2D" uid="uid://77jymvwsabns" path="res://Interfejs/Panel/Przyciski_panelu/demontowanie.png" id="35"]
+[ext_resource type="PackedScene" uid="uid://cpnarnhd52afy" path="res://Interfejs/Tło_panelu.tscn" id="35_l3l04"]
+[ext_resource type="PackedScene" uid="uid://dvgcn06ww45tw" path="res://Interfejs/Ilość_surowców.tscn" id="36_1i5sp"]
+[ext_resource type="Texture2D" uid="uid://cjb5drf3mhxv" path="res://Interfejs/Panel/Ikony_struktur/Surowce/wiertnica_miedziana_ikona.png" id="36_4ueu2"]
+
+[node name="Komendy" type="Control" unique_id=1335521264]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("6")
+metadata/_edit_group_ = true
+
+[node name="Pokazanie_panelu" type="TextureButton" parent="." unique_id=909990783]
+layout_mode = 0
+offset_left = -40.0
+offset_top = -40.0
+offset_right = -8.0
+offset_bottom = -8.0
+focus_mode = 0
+texture_normal = ExtResource("3")
+
+[node name="Demontowanie" type="TextureButton" parent="." unique_id=1380075174]
+layout_mode = 0
+offset_left = -80.0
+offset_top = -40.0
+offset_right = -48.0
+offset_bottom = -8.0
+focus_mode = 0
+texture_normal = ExtResource("35")
+
+[node name="Panel_grup_struktur" type="Control" parent="." unique_id=1376170512]
+visible = false
+anchors_preset = 0
+offset_left = -88.0
+offset_top = -128.0
+metadata/_edit_group_ = true
+
+[node name="Tło" type="NinePatchRect" parent="Panel_grup_struktur" unique_id=1012740281]
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 128.0
+texture = ExtResource("4_47go6")
+patch_margin_left = 8
+patch_margin_top = 8
+patch_margin_right = 8
+patch_margin_bottom = 8
+
+[node name="Surowce" type="TextureButton" parent="Panel_grup_struktur" unique_id=1160390926]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = 40.0
+focus_mode = 0
+texture_normal = ExtResource("8")
+
+[node name="Energia" type="TextureButton" parent="Panel_grup_struktur" unique_id=862988267]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 8.0
+offset_right = 80.0
+offset_bottom = 40.0
+focus_mode = 0
+texture_normal = ExtResource("9")
+
+[node name="Działa" type="TextureButton" parent="Panel_grup_struktur" unique_id=58650176]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 48.0
+offset_right = 40.0
+offset_bottom = 80.0
+focus_mode = 0
+texture_normal = ExtResource("10")
+
+[node name="Małe_bloki" type="TextureButton" parent="Panel_grup_struktur" unique_id=1197902929]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 48.0
+offset_right = 80.0
+offset_bottom = 80.0
+focus_mode = 0
+texture_normal = ExtResource("24")
+
+[node name="Duże_bloki" type="TextureButton" parent="Panel_grup_struktur" unique_id=1661133114]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 88.0
+offset_right = 40.0
+offset_bottom = 120.0
+focus_mode = 0
+texture_normal = ExtResource("11")
+
+[node name="Ukrywanie_panelu_grup_struktur" type="TextureButton" parent="Panel_grup_struktur" unique_id=1952976574]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 88.0
+offset_right = 80.0
+offset_bottom = 120.0
+focus_mode = 0
+texture_normal = ExtResource("12")
+
+[node name="Anulowanie" type="TextureButton" parent="." unique_id=1031219852]
+visible = false
+layout_mode = 0
+offset_left = -128.0
+offset_top = -40.0
+offset_right = -96.0
+offset_bottom = -8.0
+focus_mode = 0
+texture_normal = ExtResource("33")
+
+[node name="Wybudowanie" type="TextureButton" parent="." unique_id=1861408248]
+visible = false
+layout_mode = 0
+offset_left = -168.0
+offset_top = -40.0
+offset_right = -136.0
+offset_bottom = -8.0
+focus_mode = 0
+texture_normal = ExtResource("34")
+
+[node name="Obrócenie_w_prawo" type="TextureButton" parent="." unique_id=585747996]
+visible = false
+layout_mode = 0
+offset_left = -208.0
+offset_top = -40.0
+offset_right = -176.0
+offset_bottom = -8.0
+focus_mode = 0
+texture_normal = ExtResource("32")
+
+[node name="Obrócenie_w_lewo" type="TextureButton" parent="." unique_id=527838100]
+visible = false
+layout_mode = 0
+offset_left = -248.0
+offset_top = -40.0
+offset_right = -216.0
+offset_bottom = -8.0
+focus_mode = 0
+texture_normal = ExtResource("32")
+flip_h = true
+
+[node name="Panel_struktur" type="Control" parent="." unique_id=2091338047]
+visible = false
+anchors_preset = 0
+offset_left = -88.0
+offset_top = -256.0
+offset_bottom = -128.0
+metadata/_edit_group_ = true
+
+[node name="Tło_panelu" parent="Panel_struktur" unique_id=156950309 instance=ExtResource("35_l3l04")]
+layout_mode = 0
+offset_right = 88.0
+offset_bottom = 128.0
+
+[node name="Struktura_1" type="TextureButton" parent="Panel_struktur" unique_id=1170769535]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = 40.0
+focus_mode = 0
+texture_normal = ExtResource("36_4ueu2")
+
+[node name="Struktura_2" type="TextureButton" parent="Panel_struktur" unique_id=1480112031]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 8.0
+offset_right = 80.0
+offset_bottom = 40.0
+focus_mode = 0
+texture_normal = ExtResource("36_4ueu2")
+
+[node name="Struktura_3" type="TextureButton" parent="Panel_struktur" unique_id=238657305]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 48.0
+offset_right = 40.0
+offset_bottom = 80.0
+focus_mode = 0
+texture_normal = ExtResource("36_4ueu2")
+
+[node name="Struktura_4" type="TextureButton" parent="Panel_struktur" unique_id=672851904]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 48.0
+offset_right = 80.0
+offset_bottom = 80.0
+focus_mode = 0
+texture_normal = ExtResource("36_4ueu2")
+
+[node name="Struktura_5" type="TextureButton" parent="Panel_struktur" unique_id=1764162414]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 88.0
+offset_right = 40.0
+offset_bottom = 120.0
+focus_mode = 0
+texture_normal = ExtResource("36_4ueu2")
+
+[node name="Cena_w_surowcach2" parent="." unique_id=854255395 instance=ExtResource("34_4psxx")]
+visible = false
+layout_mode = 0
+offset_left = -184.0
+offset_top = -104.0
+offset_right = -184.0
+offset_bottom = -104.0
+
+[node name="Cena_w_surowcach" parent="." unique_id=1436264710 instance=ExtResource("34_4psxx")]
+visible = false
+layout_mode = 0
+offset_left = -184.0
+offset_top = -76.0
+offset_right = -184.0
+offset_bottom = -76.0
+
+[node name="Ilość_surowców5" parent="." unique_id=327613408 instance=ExtResource("36_1i5sp")]
+visible = false
+layout_mode = 0
+offset_left = -148.0
+offset_top = -218.0
+offset_right = -88.0
+offset_bottom = -190.0
+
+[node name="Ilość_surowców4" parent="." unique_id=1354729908 instance=ExtResource("36_1i5sp")]
+visible = false
+layout_mode = 0
+offset_left = -148.0
+offset_top = -190.0
+offset_right = -88.0
+offset_bottom = -162.0
+
+[node name="Ilość_surowców3" parent="." unique_id=1006023376 instance=ExtResource("36_1i5sp")]
+visible = false
+layout_mode = 0
+offset_left = -148.0
+offset_top = -162.0
+offset_right = -88.0
+offset_bottom = -134.0
+
+[node name="Ilość_surowców2" parent="." unique_id=1941724889 instance=ExtResource("36_1i5sp")]
+visible = false
+layout_mode = 0
+offset_left = -148.0
+offset_top = -134.0
+offset_right = -88.0
+offset_bottom = -106.0
+
+[node name="Ilość_surowców1" parent="." unique_id=1672841197 instance=ExtResource("36_1i5sp")]
+visible = false
+layout_mode = 0
+offset_left = -148.0
+offset_top = -106.0
+offset_right = -88.0
+offset_bottom = -78.0
+
+[node name="Informacje_struktury" type="Control" parent="." unique_id=393075363]
+visible = false
+anchors_preset = 0
+offset_left = -263.0
+offset_top = -78.0
+offset_right = -88.0
+metadata/_edit_group_ = true
+
+[node name="Tło" type="TextureRect" parent="Informacje_struktury" unique_id=562106035]
+self_modulate = Color(1, 1, 1, 0.498039)
+layout_mode = 0
+offset_right = 1.1904762
+offset_bottom = 1.1142857
+scale = Vector2(147, 70)
+texture = ExtResource("31")
+
+[node name="Nazwa" type="Label" parent="Informacje_struktury" unique_id=223230166]
+layout_mode = 0
+offset_top = -2.0
+offset_right = 174.0
+offset_bottom = 21.0
+pivot_offset = Vector2(224, 0)
+text = "Big block of uranium"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Numer_grupy_energetycznej_Napis" type="Label" parent="Informacje_struktury" unique_id=566504900]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 16.0
+offset_right = 58.0
+offset_bottom = 39.0
+pivot_offset = Vector2(32, 8)
+text = "Group:"
+vertical_alignment = 1
+
+[node name="Numer_grupy_energetycznej" type="Label" parent="Informacje_struktury" unique_id=2092348349]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 16.0
+offset_right = 149.0
+offset_bottom = 39.0
+text = "Lack"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Ilość_energii_Napis" type="Label" parent="Informacje_struktury" unique_id=74329976]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 34.0
+offset_right = 63.0
+offset_bottom = 57.0
+text = "Energy:"
+vertical_alignment = 1
+
+[node name="Ilość_energii" type="Label" parent="Informacje_struktury" unique_id=11968446]
+layout_mode = 0
+offset_left = 87.0
+offset_top = 34.0
+offset_right = 124.0
+offset_bottom = 57.0
+text = "3374"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Ukośnik" type="Label" parent="Informacje_struktury" unique_id=1291046700]
+layout_mode = 0
+offset_left = 126.0
+offset_top = 34.0
+offset_right = 133.0
+offset_bottom = 57.0
+text = "/"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Maksymalna_ilość_energii" type="Label" parent="Informacje_struktury" unique_id=7456725]
+layout_mode = 0
+offset_left = 134.0
+offset_top = 34.0
+offset_right = 171.0
+offset_bottom = 57.0
+text = "3447"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Ilość_wytrzymałości_Napis" type="Label" parent="Informacje_struktury" unique_id=77037291]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 52.0
+offset_right = 86.0
+offset_bottom = 75.0
+text = "Durability:"
+vertical_alignment = 1
+
+[node name="Ilość_wytrzymałości" type="Label" parent="Informacje_struktury" unique_id=2073809815]
+layout_mode = 0
+offset_left = 87.0
+offset_top = 52.0
+offset_right = 124.0
+offset_bottom = 75.0
+text = "3335"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Ukośnik2" type="Label" parent="Informacje_struktury" unique_id=994975378]
+layout_mode = 0
+offset_left = 126.0
+offset_top = 52.0
+offset_right = 133.0
+offset_bottom = 75.0
+text = "/"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Maksymalna_wytrzymałość" type="Label" parent="Informacje_struktury" unique_id=1330077599]
+layout_mode = 0
+offset_left = 134.0
+offset_top = 52.0
+offset_right = 171.0
+offset_bottom = 75.0
+text = "5556"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[connection signal="button_up" from="Pokazanie_panelu" to="." method="_on_pokazanie_panelu_button_up"]
+[connection signal="button_up" from="Demontowanie" to="." method="_on_demontowanie_button_up"]
+[connection signal="button_up" from="Panel_grup_struktur/Surowce" to="." method="_on_surowce_button_up"]
+[connection signal="button_up" from="Panel_grup_struktur/Energia" to="." method="_on_energia_button_up"]
+[connection signal="button_up" from="Panel_grup_struktur/Działa" to="." method="_on_działa_button_up"]
+[connection signal="button_up" from="Panel_grup_struktur/Małe_bloki" to="." method="_on_małe_bloki_button_up"]
+[connection signal="button_up" from="Panel_grup_struktur/Duże_bloki" to="." method="_on_duże_bloki_button_up"]
+[connection signal="pressed" from="Panel_grup_struktur/Ukrywanie_panelu_grup_struktur" to="." method="_on_ukrywanie_panelu_grup_struktur_pressed"]
+[connection signal="button_up" from="Anulowanie" to="." method="_on_anulowanie_button_up"]
+[connection signal="button_up" from="Wybudowanie" to="." method="_on_wybudowanie_button_up"]
+[connection signal="button_up" from="Obrócenie_w_prawo" to="." method="_on_obrócenie_w_prawo_button_up"]
+[connection signal="button_up" from="Obrócenie_w_lewo" to="." method="_on_obrócenie_w_lewo_button_up"]
+[connection signal="button_up" from="Panel_struktur/Struktura_1" to="." method="_on_struktura_1_button_up"]
+[connection signal="button_up" from="Panel_struktur/Struktura_2" to="." method="_on_struktura_2_button_up"]
+[connection signal="button_up" from="Panel_struktur/Struktura_3" to="." method="_on_struktura_3_button_up"]
+[connection signal="button_up" from="Panel_struktur/Struktura_4" to="." method="_on_struktura_4_button_up"]
+[connection signal="button_up" from="Panel_struktur/Struktura_5" to="." method="_on_struktura_5_button_up"]

@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://b43ijmmkt36uo"]
+
+[ext_resource type="Script" uid="uid://bg0dgd46236s6" path="res://Budynki/Energia/punkt_energii.gd" id="1_koxlp"]
+[ext_resource type="Texture2D" uid="uid://co6p1s2ooscca" path="res://Budynki/Energia/punkt_energii.png" id="2_6mfdq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cy6pn"]
+atlas = ExtResource("2_6mfdq")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vwaa8"]
+atlas = ExtResource("2_6mfdq")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wboyo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cy6pn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vwaa8")
+}],
+"loop": false,
+"name": &"default",
+"speed": 0.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_m0hgo"]
+radius = 8.0
+
+[node name="Punkt_energii" type="StaticBody2D" unique_id=1810470881]
+collision_layer = 22
+collision_mask = 0
+script = ExtResource("1_koxlp")
+rola_energetyczna = 2
+identyfikator = 21
+"maksymalna_ilość_wytrzymałości" = 50
+
+[node name="Obudowa" type="AnimatedSprite2D" parent="." unique_id=169416843]
+sprite_frames = SubResource("SpriteFrames_wboyo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1578061161]
+shape = SubResource("CircleShape2D_m0hgo")

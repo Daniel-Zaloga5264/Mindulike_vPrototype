@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://kyod1gwhejj2"]
+
+[ext_resource type="PackedScene" uid="uid://bd2xq71pjleat" path="res://Elementy_budynków/Struktura_z_przepływem_energii_i_wejściem_surowców.tscn" id="1_wn5ci"]
+[ext_resource type="Texture2D" uid="uid://b72n08jhbk7a8" path="res://Budynki/huta_stali.png" id="2_76sta"]
+[ext_resource type="Script" uid="uid://coohijvwcwd2x" path="res://Budynki/huta_stali.gd" id="2_u6c0o"]
+[ext_resource type="PackedScene" uid="uid://d2dlmpbcj7vo8" path="res://Elementy_budynków/Wyjście_surowców.tscn" id="4_qene1"]
+[ext_resource type="AudioStream" uid="uid://mdqt2m0e5jxg" path="res://Dźwięki/huta_stali.wav" id="5_qene1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_urcn1"]
+atlas = ExtResource("2_76sta")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yfpbi"]
+atlas = ExtResource("2_76sta")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_adryg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_urcn1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yfpbi")
+}],
+"loop": false,
+"name": &"default",
+"speed": 0.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hh256"]
+size = Vector2(32, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5j7pj"]
+size = Vector2(19, 19)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7ci88"]
+
+[node name="Huta_stali" unique_id=1127783481 instance=ExtResource("1_wn5ci")]
+script = ExtResource("2_u6c0o")
+"maksymalny_przepływ_energii" = 100
+"maksymalna_ilość_surowców" = 5
+czas_pracy = 120
+rola_energetyczna = 3
+identyfikator = 14
+"maksymalna_ilość_wytrzymałości" = 75
+
+[node name="Obudowa" parent="." index="0" unique_id=1732178398]
+sprite_frames = SubResource("SpriteFrames_adryg")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1458337755]
+shape = SubResource("RectangleShape2D_hh256")
+
+[node name="CollisionShape2D" parent="Blokada_surowców" parent_id_path=PackedInt32Array(1046570904) index="0" unique_id=1717329143]
+shape = SubResource("RectangleShape2D_5j7pj")
+
+[node name="Wejście_surowców" parent="." index="3" unique_id=1575467885]
+collision_mask = 2048
+
+[node name="CollisionShape2D" parent="Wejście_surowców" index="0" unique_id=1764392989]
+shape = SubResource("RectangleShape2D_7ci88")
+
+[node name="Wejście_surowców2" type="Area2D" parent="." index="4" unique_id=1012912829]
+collision_layer = 0
+collision_mask = 8192
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wejście_surowców2" index="0" unique_id=1188245298]
+shape = SubResource("RectangleShape2D_7ci88")
+
+[node name="Wyjście_surowców" parent="." index="5" unique_id=505936345 instance=ExtResource("4_qene1")]
+position = Vector2(-8, -24)
+
+[node name="Dźwięk_pracy" type="AudioStreamPlayer2D" parent="." index="6" unique_id=275736856]
+stream = ExtResource("5_qene1")
+volume_db = -25.0
+max_distance = 600.0
+bus = &"SFX"

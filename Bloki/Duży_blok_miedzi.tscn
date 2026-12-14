@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dte8wahxu1ka"]
+
+[ext_resource type="Texture2D" uid="uid://r0lpjpytnh43" path="res://Interfejs/Dudzki/Bloki/duży_blok_miedzi.png" id="1"]
+[ext_resource type="PackedScene" path="res://Elementy_budynków/Blok_2_2.tscn" id="2"]
+
+[node name="Duży_blok_miedzi" unique_id=2127542131 instance=ExtResource("2")]
+identyfikator = 52
+"maksymalna_ilość_wytrzymałości" = 800
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("1")

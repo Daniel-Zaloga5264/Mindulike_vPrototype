@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dsvu6ybsrwsp2"]
+
+[ext_resource type="PackedScene" uid="uid://cgu6vb0tv7jd4" path="res://Surowce/Surowiec.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://c42jqi7sh070q" path="res://Surowce/uran.png" id="2"]
+
+[node name="Uran" unique_id=708923618 instance=ExtResource("1")]
+collision_layer = 33792
+
+[node name="Sprite2D" parent="." index="0" unique_id=2124644434]
+texture = ExtResource("2")

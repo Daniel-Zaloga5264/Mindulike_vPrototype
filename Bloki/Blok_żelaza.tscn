@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://4sy6f743q15p"]
+
+[ext_resource type="Texture2D" uid="uid://cqffpboeuumtl" path="res://Interfejs/Dudzki/Bloki/blok_żelaza.png" id="1"]
+[ext_resource type="PackedScene" uid="uid://b8qqonssktpna" path="res://Elementy_budynków/Blok_1_1.tscn" id="2"]
+
+[node name="Blok_żelaza" unique_id=242980583 instance=ExtResource("2")]
+identyfikator = 43
+"maksymalna_ilość_wytrzymałości" = 400
+
+[node name="Sprite2D" parent="." index="0" unique_id=1788983654]
+texture = ExtResource("1")
